@@ -1,12 +1,12 @@
 #!/usr/bin/env python3
-"""How to Make Madam Moiselle Perfume — one DIY recipe, 279 characters.
+"""How to Make Madam Moiselle Perfume — one DIY recipe, 280 characters.
 
 An original "inspired by" recreation from the public notes only: citrus top
 (bergamot, orange, mandarin, orange blossom), floral heart (Turkish rose,
 jasmine, ylang ylang, mimosa) and warm base (patchouli, vanilla, vetiver,
-tonka, white musk, opoponax). Bare note names count as one drop; a number
-after a name is that many drops. The commercial formula is proprietary and
-is not claimed here.
+tonka, white musk, opoponax). A number after a name is that many drops;
+"rest 1 drop" means every note listed without a number is one drop. The
+commercial formula is proprietary and is not claimed here.
 
 The closing line is a double callback: "patience" is both the two-week
 maceration the recipe asks for and the final "note" of the perfume itself.
@@ -15,10 +15,10 @@ import os
 
 ENTRY = (
     "DIY Madam Moiselle: 30ml alcohol, bergamot 3, orange 2, mandarin 2, "
-    "orange blossom, Turkish rose 3, jasmine 2, ylang ylang, mimosa, "
-    "patchouli 2, vanilla 2, vetiver, tonka, white musk, opoponax. "
-    "Steep 2w dark, shake daily. Patch-test; avoid eyes, flame "
-    "\u2014 patience, the final note."
+    "orange blossom; Turkish rose 3, jasmine 2, ylang ylang, mimosa; "
+    "patchouli 2, vanilla 2, vetiver, tonka, white musk, opoponax, "
+    "rest 1 drop. Macerate 2w dark, dilute first. Patch-test; avoid "
+    "eyes, flame \u2014 patience."
 )
 
 # All 14 public notes must appear: 4 top, 4 heart, 6 base.
